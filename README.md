@@ -82,13 +82,6 @@ Proyek menggunakan pola pemisahan **Model – Service – View** agar kode rapi 
 
 ---
 
-## 📸 Tampilan Aplikasi
-
-| Halaman Utama | Pencarian | Detail Resep | Menu Favorit |
-|:---:|:---:|:---:|:---:|
-| ![Halaman Utama](screenshots/home.png) | ![Pencarian](screenshots/search.png) | ![Detail](screenshots/detail.png) | ![Favorit](screenshots/favorites.png) |
-
----
 
 ## 👤 Identitas
 
